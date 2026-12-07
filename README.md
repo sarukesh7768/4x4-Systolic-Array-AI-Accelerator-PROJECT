@@ -4,10 +4,7 @@
 
 ### Hardware Implementation using SkyWater 130nm PDK
 
-**Ishaan Singhal**
-Delhi Technological University
 
----
 
 # Abstract
 
